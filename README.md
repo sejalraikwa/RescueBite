@@ -51,5 +51,6 @@ The platform enables donors to share surplus food, NGOs to discover and claim av
 ### Additional Tools
 - Git & GitHub
 - VS Code
+- Claude AI
 
 ---
